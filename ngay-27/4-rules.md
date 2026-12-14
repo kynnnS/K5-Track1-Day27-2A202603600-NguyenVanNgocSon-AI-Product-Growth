@@ -33,8 +33,8 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số v
 - NẾU: G1 < 36,7% (đỏ)
 - TRONG: 1 tháng đã đối soát xong với nền tảng
 - VÀ: O2 của tháng đó > 380đ/phút hoặc tỷ lệ chia thực tế > 50% (để biết nguyên nhân là chi phí hay là chia)
-- THÌ: Dừng mọi chương trình tặng phút hoặc miễn phí cho nhà xe; đàm phán lại tỷ lệ chia với nền tảng xuống ≤ 47,2% (mang phép tính G1 vào cuộc họp); nếu nguyên nhân là chi phí thì chạy Luật 3
-- KHÔNG THÌ: Không đẩy thêm lượng phút hay nhà xe để "bù bằng số lượng" khi mỗi phút đang dưới mức lãi; không báo cáo phút tăng như tăng trưởng
+- THÌ: Dừng mọi chương trình tặng phút hoặc miễn phí cho nhà xe; đàm phán lại tỷ lệ chia với nền tảng xuống ≤ khoảng 47,2% (mức này chỉ đúng khi chi phí AI 380đ/phút; mang phép tính G1 vào cuộc họp); nếu nguyên nhân là chi phí thì chạy Luật 3
+- KHÔNG THÌ: Không đẩy thêm lượng phút hay nhà xe để "bù bằng số lượng" khi lãi gộp sau chia đang dưới 36,7% (vẫn có lãi nhưng dưới mức Khối 1 và dưới mục tiêu 40%); không báo cáo phút tăng như tăng trưởng
 
 ## Luật 5 · L2 % cuộc gọi phải chuyển người
 - NẾU: L2 cao hơn mốc TỰ ĐO của chính nó (trung bình 2 tuần đo đầu, có mốc ngày 11/01/2027); trước ngày đó luật chưa chạy

@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: L1 · Partner activation 30 ngày đang 2 ÷ 14 ≈ 14,3%, màu ĐỎ (ngưỡng đỏ < 30%): nền tảng giới thiệu 14 nhà xe nhưng chỉ 2 nhà xe có cuộc gọi hành khách trong 30 ngày đầu.
-- Luật chạy đầu tiên: Luật 1 ⏹, vì L1 ≈ 14,3% < 30% trên mẫu 14 nhà xe (≥ 5): từ thứ Hai dừng nhận nhà xe mới, gọi 9 nhà xe chưa bật bot để tìm chỗ tắc.
-- Tôi sẽ KHÔNG: ký thêm nhà xe hay khoe "14 nhà xe đã ký" và "phút tăng 73,7%" như tăng trưởng, khi mới 5/14 nhà xe bật bot, 31% cuộc gọi phải chuyển người và 1 nhà xe chiếm ≈ 62,1% số phút.
+- Đèn bật trước: L1 · partner activation 30 ngày là đèn quan trọng nhất, hiện XÁM vì đề chưa có ngày ký; mới biết 5/14 nhà xe được giới thiệu đã bật bot (≈ 35,7%) và 2/5 nhà xe đã bật có cuộc gọi đầu trong 30 ngày (ngày 9 và 21).
+- Luật chạy đầu tiên: Chưa luật nào đủ bằng chứng; Luật 1 ⏹ là luật kiểm đầu tiên nhưng còn thiếu ngày ký của 14 nhà xe và 2 kỳ đo tuần, nên thứ Hai 21/12/2026 tôi lấy ngày ký từ nền tảng, ghép log cuộc gọi thật, tính L1 ở hai ngày chốt 21/12 và 28/12/2026.
+- Tôi sẽ KHÔNG: báo 66.000 phút (+73,7%) là tăng trưởng, vì 1 nhà xe chiếm 41.000 ÷ 66.000 ≈ 62,1% số phút và chưa có O3/O4 để biết phút tăng do bot chốt được vé hay do bot nói dài (đã có 2 nhà xe phản ánh).

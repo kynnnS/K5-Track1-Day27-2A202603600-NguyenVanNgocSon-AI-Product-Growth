@@ -21,7 +21,7 @@ Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của
 - `Chưa đo được, làm được trong 2 tuần`: cột 3 ghi cần gì;
 - `Chưa biết cách đo`: cột 3 ghi vì sao. Ô này ghi thật, không giấu.
 
-6 dòng đầu là bộ B2B2C trong slide. 3 dòng sau tôi thêm: chất lượng người dùng cuối (bài học Klarna), chi phí AI, và tỷ lệ tự chốt vé (cho guardrail kiểu BIVA).
+Bảng có 10 dòng. 6 dòng đầu là bộ B2B2C trong slide. 4 dòng sau tôi thêm: 2 dòng chất lượng người dùng cuối (bài học Klarna), chi phí AI, và tỷ lệ tự chốt vé (cho guardrail kiểu BIVA).
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
