@@ -98,7 +98,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 - Họ và tên: Nguyễn Văn Ngọc Sơn
 - Mã học viên: 2A202603600
-- Lớp: <!-- Điền -->
+- Lớp: L3
 - Bài đã chọn: C · Tổng đài AI đặt vé
 
 | Trạm | Ở đâu |
